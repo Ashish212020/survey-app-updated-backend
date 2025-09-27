@@ -25,7 +25,7 @@ const server = http.createServer(app);
 // This list contains the URLs that are allowed to make requests to your API.
 const allowedOrigins = [
     'http://localhost:5173', // For local development
-     'https://mern-survery-app-frontend.onrender.com' // TODO: Add your live frontend URL here after deploying it
+     'https://mern-survey-frontend-updated-app.onrender.com' // TODO: Add your live frontend URL here after deploying it
 ];
 
 const corsOptions = {
